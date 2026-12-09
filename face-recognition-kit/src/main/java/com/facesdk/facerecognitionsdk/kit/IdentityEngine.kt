@@ -1,0 +1,40 @@
+package com.facesdk.facerecognitionsdk.kit
+
+import android.content.Context
+import android.graphics.Bitmap
+/** Seam between the demo UI and [com.facesdk.facerecognitionsdk.FaceEngine]. */
+interface IdentityEngine {
+    val available: Boolean
+    val sdkVersion: String
+
+    fun machineCode(context: Context): String
+    fun activate(context: Context, license: String): Int
+    fun isActivated(): Boolean
+    fun licenseStatusJson(): String?
+
+    /** Unpacks the model pack and loads the engine. Call once, off the main thread. */
+    fun init(context: Context): Int
+
+    /**
+     * One decoded frame. [detect] and [template] share it.
+     * The block should not keep the [Frame] after it returns.
+     */
+    fun <T> use(bitmap: Bitmap, block: (Frame) -> T): T
+
+    fun similarity(a: ByteArray, b: ByteArray): Float
+
+    companion object {
+        const val SUCCESS = 0
+        const val LICENSE_INVALID = 1
+        const val LICENSE_EXPIRED = 2
+        const val NOT_ACTIVATED = 3
+        const val INIT_FAILED = 4
+        const val SDK_MISSING = -100
+    }
+}
+
+interface Frame {
+    fun detect(liveness: Boolean, pose: Boolean = true, eyes: Boolean = true): List<DetectedFace>
+    fun detectAttributes(): List<DetectedFace>
+    fun template(face: DetectedFace): ByteArray?
+}

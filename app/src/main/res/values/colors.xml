@@ -1,16 +1,5 @@
-
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="seed">#6750A4</color>
-    <color name="lineColor">#FDB528</color>
-    <color name="buttonBackgroundColor">#FDB528</color>
-    <color name="buttonTextColor">#FFFFFF</color>
-    <color name="primaryTextColor">#FDB528</color>
-    <color name="secondaryTextColor">#FFC107</color>
-    <color name="titleTextColor">#FDB528</color>
-    <color name="backgroundColor">#FFFFFF</color>
-    <color name="thirdTextColor">#1D192B</color>
-
-    <color name="itemBackgroundColor">#eeeeee</color>
     <color name="md_theme_light_primary">#6750A4</color>
     <color name="md_theme_light_onPrimary">#FFFFFF</color>
     <color name="md_theme_light_primaryContainer">#EADDFF</color>
@@ -71,6 +60,12 @@
     <color name="md_theme_dark_surfaceTint">#D0BCFF</color>
     <color name="md_theme_dark_outlineVariant">#49454F</color>
     <color name="md_theme_dark_scrim">#000000</color>
-
-    <color name="background1">#252525</color>
+    <color name="fp_bg">#1C1B1F</color>
+    <color name="status_info">#1976D2</color>
+    <color name="liveness_real">#2EE6A6</color>
+    <color name="status_match">#2E7D32</color>
+    <color name="status_nomatch">#B26A00</color>
+    <color name="danger">#B3261E</color>
+    <color name="camera_chip">#CC1C1B1F</color>
+    <color name="white">#FFFFFF</color>
 </resources>
