@@ -12,7 +12,7 @@ tasks.register('checkEngineAar') {
         if (!publishArtifactFile.exists()) {
             throw new GradleException(
                 "Missing ${publishArtifactFile}.\n" +
-                "Download the engine from the FaceRecognition-LivenessDetection-Android release.")
+                "Download the engine from the Face-Recognition-SDK-Android release.")
         }
     }
 }

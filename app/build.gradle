@@ -70,7 +70,7 @@ if (!sdkAar.exists()) {
     throw new GradleException(
         "Missing libs/facerecognitionsdk.aar.\n" +
         "Download facerecognitionsdk.aar from\n" +
-        "https://github.com/FaceOnLive/FaceRecognition-LivenessDetection-Android/releases/tag/latest\n" +
+        "https://github.com/FaceOnLive/Face-Recognition-SDK-Android/releases/tag/sdk-full\n" +
         "and place it at " + sdkAar
     )
 }

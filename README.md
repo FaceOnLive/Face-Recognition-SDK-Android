@@ -25,12 +25,41 @@ Self-hosted identity checks for AI agents via MCP and REST.
 
 # FaceOnLive Face Recognition & Liveness Detection SDK for Android — On-Device, Offline
 
+<!-- faceonlive-overview:start -->
+<p align="center">
+<img src="https://img.shields.io/badge/platform-Android-7A5BC4?style=flat-square&logo=android&logoColor=white" alt="badge">
+<img src="https://img.shields.io/badge/runs-100%25_offline-2A1E3D?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/liveness-passive-C0541A?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/by-FaceOnLive-EC8A3A?style=flat-square" alt="badge">
+</p>
+
+On-device **face recognition SDK for Android** with passive **liveness detection (anti-spoofing)**, 1:1 face matching and 1:N face identification. Everything runs offline on the phone: no images or biometric data leave the device.
+
+| | |
+| --- | --- |
+| **Platform** | Android |
+| **Integration** | AAR · Kotlin / Java |
+| **Deployment** | On-device — runs inside your app, no backend needed |
+| **Website** | [faceonlive.com](https://faceonlive.com) · [solutions.faceonlive.si](https://solutions.faceonlive.si) |
+
+### Highlights
+
+- **Passive liveness detection** — one capture, no blinks or head turns; rejects photo, screen-replay and mask attacks
+- **Face recognition** — detection, 1:1 matching and 1:N identification against your own enrolled people
+- **Private by design** — offline, no cloud calls; biometric data stays on your device or server
+- **Production licensing** — license keys bound to your app id or machine code
+
+### Use cases
+
+eKYC and customer onboarding · access control and face attendance · visitor and workforce check-in · fraud prevention · presentation-attack detection.
+<!-- faceonlive-overview:end -->
+
 Jump: [Quick start](#quick-start) · [Get the library](#get-the-library-facerecognitionsdkaar) · [Run the demo](#run-the-demo) · [SDK License](#sdk-license) · [Setup on your own app](#setup-on-your-own-app) · [About SDK](#about-sdk)
 
 ## Quick start
 
-- [ ] Clone FaceRecognition-LivenessDetection-Android
-- [ ] Download `facerecognitionsdk.aar` from Releases into `libs/` — [Get the library](#get-the-library-facerecognitionsdkaar)
+- [ ] Clone Face-Recognition-SDK-Android
+- [ ] Download `facerecognitionsdk.aar` from [Releases](https://github.com/FaceOnLive/Face-Recognition-SDK-Android/releases) into `libs/` — [Get the library](#get-the-library-facerecognitionsdkaar)
 - [ ] Open the folder in Android Studio and run `:app` on a **physical** phone
 - [ ] The demo ships with a license key for `com.facesdk.facerecognitionsdk`; contact FaceOnLive for your own `applicationId`
 
@@ -52,7 +81,7 @@ Jump: [Quick start](#quick-start) · [Get the library](#get-the-library-facereco
 | Step | What you need |
 | ---- | ------------- |
 | 1 | Android Studio (Hedgehog or newer) and Java 17 |
-| 2 | `libs/facerecognitionsdk.aar` from the release page — see [Get the library](#get-the-library-facerecognitionsdkaar) |
+| 2 | `libs/facerecognitionsdk.aar` from the [release page](https://github.com/FaceOnLive/Face-Recognition-SDK-Android/releases) — see [Get the library](#get-the-library-facerecognitionsdkaar) |
 | 3 | A **physical** phone. The emulator has no usable camera for liveness |
 | 4 | A license key for your `applicationId`. The demo already has one for `com.facesdk.facerecognitionsdk` |
 
@@ -71,16 +100,16 @@ Jump: [Quick start](#quick-start) · [Get the library](#get-the-library-facereco
 
 `libs/facerecognitionsdk.aar` is empty on GitHub because the binary is too large. Gradle fails fast when the file is missing.
 
-**Download the engine from Releases**
+**Download the engine from [Releases](https://github.com/FaceOnLive/Face-Recognition-SDK-Android/releases)**
 
 ```bash
-cd FaceRecognition-LivenessDetection-Android
+cd Face-Recognition-SDK-Android
 ```
 
 Put the file **here** — not in a nested folder:
 
 ```text
-FaceRecognition-LivenessDetection-Android/
+Face-Recognition-SDK-Android/
 └── libs/
     └── facerecognitionsdk.aar
 ```
@@ -119,7 +148,7 @@ Find this, and put your key in place of the demo one:
 
 ```kotlin
 const val KEY =
-    "RlBMMQMAAQDJx5NBpyjuxrTSuz8MAgAA…"
+    "<YOUR_LICENSE_KEY>"
 ```
 
 Rebuild and run. The Settings tab shows the license state, and the engine reports `NOT_ACTIVATED`, `LICENSE_INVALID` or `LICENSE_EXPIRED` when a key does not fit the app.
