@@ -239,8 +239,8 @@ val score = FaceDetector.similarity(templateA, templateB)
 ```
 
 Detector tuning (`patchMode`, `patchSize`, `detectionThreshold`, `maxFaces`,
-`keepPartialFaces`) lives on the engine `FaceEngine.DetectOptions` — Luxand
-defaults `fast` / `640` / `0.64` / `100` / trim edge faces.
+`keepPartialFaces`) lives on the engine `FaceEngine.DetectOptions` — the defaults are
+`fast` / `640` / `0.64` / `100` / trim edge faces.
 
 **3. Enroll and identify (1:N)**
 
