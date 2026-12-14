@@ -8,16 +8,10 @@
 <a href="https://huggingface.co/FaceOnLive"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/demos.svg" alt="Try live demos" width="142" height="28"></a>&nbsp;
 <a href="https://faceonlive.com/contacts/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/evaluation.svg" alt="Request evaluation" width="152" height="28"></a>
 <br>
-<a href="https://faceonlive.com/" title="FaceOnLive website"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/faceonlive.svg" alt="FaceOnLive website" width="24" height="24"></a>&ensp;
-<a href="mailto:contact@faceonlive.com" title="Email FaceOnLive"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/email.svg" alt="Email FaceOnLive" width="24" height="24"></a>&ensp;
-<a href="https://www.linkedin.com/company/faceonlive-sdk/" title="FaceOnLive on LinkedIn"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/linkedin.svg" alt="FaceOnLive on LinkedIn" width="24" height="24"></a>&ensp;
-<a href="https://x.com/face_on_live" title="FaceOnLive on X"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/x.svg" alt="FaceOnLive on X" width="24" height="24"></a>&ensp;
-<a href="https://huggingface.co/FaceOnLive" title="FaceOnLive on Hugging Face"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/huggingface.svg" alt="FaceOnLive on Hugging Face" width="24" height="24"></a>
-<br>
 <a href="https://solutions.faceonlive.si/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23" align="absmiddle"></a>&nbsp;
 Self-hosted identity checks for AI agents via MCP and REST.
 </p>
-
+<div align="center"><a href="https://trendshift.io/repositories/405621?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-405621" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/405621/daily?language=Kotlin" alt="FaceOnLive%2FFace-Recognition-SDK-Android | Trendshift" width="250" height="55"/></a></div>
 <p align="center"><sub><b>On-device face recognition, 1:N identification and passive liveness detection SDK for Android (AAR, Kotlin/Java). Offline, no cloud. FaceOnLive.</b></sub></p>
 
 > Part of the [FaceOnLive](https://faceonlive.com) on-premises identity verification suite · [solutions.faceonlive.si](https://solutions.faceonlive.si) · [Face-Recognition-SDK-Android on GitHub](https://github.com/FaceOnLive/Face-Recognition-SDK-Android)
