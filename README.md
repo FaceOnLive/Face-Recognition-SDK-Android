@@ -75,6 +75,10 @@ See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_sourc
 |---|---|
 | Face liveness / anti-spoofing (Android) | [Face-Liveness-Detection-SDK-Android](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Android) |
 | ID card, passport & driver license OCR (with document liveness) (Android) | [ID-Card-Passport-Recognition-SDK-Android](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android) |
+| Face attendance system (open source) | [face-attendance-system](https://github.com/FaceOnLive/face-attendance-system) |
+| Face access control (open source) | [face-access-control](https://github.com/FaceOnLive/face-access-control) |
+| Python client for the Identity Hub API | [faceonlive-python](https://github.com/FaceOnLive/faceonlive-python) |
+| eKYC, liveness and ID verification guides | [kyc-guides](https://github.com/FaceOnLive/kyc-guides) |
 | Identity verification for AI agents (MCP) | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) |
 
 **Next step:** [read the Android docs](https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=readme&utm_campaign=Face-Recognition-SDK-Android#fr-android) or [request a trial](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Recognition-SDK-Android).
